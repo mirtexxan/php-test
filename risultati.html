@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Parametri ricevuti con GET</h2>
+
+<p id="output"></p>
+
+<script>
+
+// prende tutta la query string dell'URL
+const params = new URLSearchParams(window.location.search);
+
+// estrae i parametri
+const nome = params.get("nome");
+const eta = params.get("eta");
+
+// mostra i valori nella pagina
+document.getElementById("output").innerHTML =
+"Nome: " + nome + "<br>" +
+"Età: " + eta;
+
+</script>
+
+</body>
+</html>
